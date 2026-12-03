@@ -68,11 +68,14 @@ View the results in a side-by-side comparison grid:
 bash
 npx promptfoo@latest view
 What I learned
+
 Exact-match assertions don't work for translation. Semantic similarity against a reference, plus an LLM judge, gives far more useful signal than string comparison.
 Register is a real test dimension. "How are you?" has formal and informal forms in every language tested, and the models don't always stay consistent. Fixing the expected register in reference translations makes that drift visible.
 One config, many tests. Array variables and scenarios turn a few lines of YAML into a full test matrix across languages, prompts and models. That's the same idea as data-driven testing in traditional QA.
 Prompt wording is part of what you're testing. Running a strong and a weak prompt side by side measures how fragile the output is, not just whether one prompt works.
+
 Next steps
+
 Add product-name preservation tests, e.g. check that brand names like "Spotify" or "iPhone" stay untranslated, using contains assertions
 Add explicit formal/informal tone tests with llm-rubric (e.g. "Is this written in the informal register?")
 Run the suites in CI so a model or prompt change can't silently reduce translation quality

@@ -44,6 +44,8 @@ Speak in {{language}}: {{input}}
 
 The first gives the model a clear role and task. The second is deliberately vague. Comparing them shows how much prompt wording affects translation quality and consistency.
 
+3. Added product-name preservation tests, e.g. check that brand names like "Spotify" or "iPhone" stay untranslated, using contains assertions
+
 Running it
 
 You need Node.js, plus API keys for OpenAI and Anthropic.
@@ -76,7 +78,6 @@ Prompt wording is part of what you're testing. Running a strong and a weak promp
 
 Next steps
 
-Add product-name preservation tests, e.g. check that brand names like "Spotify" or "iPhone" stay untranslated, using contains assertions
 Add explicit formal/informal tone tests with llm-rubric (e.g. "Is this written in the informal register?")
 Run the suites in CI so a model or prompt change can't silently reduce translation quality
 

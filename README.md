@@ -77,4 +77,3 @@ Add product-name preservation tests, e.g. check that brand names like "Spotify" 
 Add explicit formal/informal tone tests with llm-rubric (e.g. "Is this written in the informal register?")
 Run the suites in CI so a model or prompt change can't silently reduce translation quality
 
-

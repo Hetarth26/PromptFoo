@@ -28,3 +28,12 @@ tests:
       - type: llm-rubric
         value: 'Is this a correct translation of "{{input}}" into {{language}}? Score 1-5 where 5 is perfect.'
         threshold: 0.7
+
+  - vars:
+      language: [French, German, Spanish]
+      input: 'Open the Spotify app on your iPhone'
+    assert:
+      - type: contains
+        value: 'Spotify'
+      - type: contains
+        value: 'iPhone'

@@ -36,6 +36,8 @@ OpenAI gpt-4.1
 Anthropic claude-sonnet-5
 Prompt variants
 
+3. Added product-name preservation tests, e.g. check that brand names like "Spotify" or "iPhone" stay untranslated, using contains assertions
+
 Prompts.txt holds two prompts, so the same tests also compare prompt quality:
 
 You're a translator. Translate this into {{language}}: {{input}}
@@ -43,8 +45,6 @@ You're a translator. Translate this into {{language}}: {{input}}
 Speak in {{language}}: {{input}}
 
 The first gives the model a clear role and task. The second is deliberately vague. Comparing them shows how much prompt wording affects translation quality and consistency.
-
-3. Added product-name preservation tests, e.g. check that brand names like "Spotify" or "iPhone" stay untranslated, using contains assertions
 
 Running it
 
